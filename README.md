@@ -1,4 +1,4 @@
-# Student Expense Tracker
+# Student Expense Tracker (MERN STACK)
 
 A full-stack web application to help students track daily expenses.
 
